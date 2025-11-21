@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CourseOne</string>
+
+    <!-- Add these missing strings -->
+    <string name="add_task">Add a task</string>
+    <string name="btn_add">Add</string>
+    <string name="del">Delete task</string>
+    <string name="task_title">Task Title</string>
+</resources>
